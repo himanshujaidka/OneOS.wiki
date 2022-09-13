@@ -4,8 +4,6 @@ OneOS is a distributed middleware for running edge computing applications, which
 
 > Before moving further read this small intro about [ThingsJS](https://github.com/himanshujaidka/OneOS/wiki/ThingsJS-Intro)
 
-* [Explanation of high-level system design](https://github.com/himanshujaidka/OneOS/wiki/High-Level-System-Design)
-
 ### Features of OneOS
 1.) Using the POSIX interface to preserve the portability of user applications.
 
@@ -21,7 +19,7 @@ different runtimes.
 
 6.) As a comparison to [ThingsJS]([ThingsJS](https://github.com/DependableSystemsLab/ThingsJS)), OneOS run the video-streaming app 3 times faster.
 
-* Explanation of high-level system design of OneOS
+****[Explanation of high-level system design](https://github.com/himanshujaidka/OneOS/wiki/High-Level-System-Design)****
 
 ### Let's understand with the video-surveillance example
 ![video-surveillance app img](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/9708727/9708918/9708969/9708969-fig-1-source-large.gif)
