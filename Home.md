@@ -4,6 +4,7 @@ OneOS is a distributed middleware for running edge computing applications, which
 
 > Before moving further read this small intro about [ThingsJS](https://github.com/himanshujaidka/OneOS/wiki/ThingsJS-Intro)
 
+* [Explanation of high-level system design](https://github.com/himanshujaidka/OneOS/wiki/High-Level-System-Design)
 
 ### Features of OneOS
 1.) Using the POSIX interface to preserve the portability of user applications.
