@@ -1,14 +1,26 @@
 Welcome to the OneOS wiki!
 ## Overview
 OneOS is a distributed middleware for running edge computing applications, which follows the POSIX standards. The objective is to create software that deals with both heterogeneity and dynamism in order to help developers as well as management services.
+
+> Before moving further read this small intro about ThingsJS
+
+
 ### Features of OneOS
 1.) Using the POSIX interface to preserve the portability of user applications.
 
 2.) Provides a single system image of the network to provide location and failure transparency.  
 
-3.) Having a programming interface for the distributed platform using Domain-specific language.
+3.) Having a programming interface for the distributed platform using Domain-specific language(DSL).
 
-4.) Processes will be able to run on different runtimes and are connected via pipes and will be easily migrated to different runtimes.
+4.) Processes will be able to run on different runtimes and are connected via pipes and will be easily migrated to 
+
+different runtimes.
 
 5.) Supports distributed data-flow pipelines.
 
+6.) As a comparison to [ThingsJS]([ThingsJS](https://github.com/DependableSystemsLab/ThingsJS)), OneOS run the video-streaming app 3 times faster.
+
+### Let's understand with the video-surveillance example
+![video-surveillance app img](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/9708727/9708918/9708969/9708969-fig-1-source-large.gif)
+
+1. The components of this app are written in javascript and initially using the  framework. 
