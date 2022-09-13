@@ -2,7 +2,7 @@ Welcome to the OneOS wiki!
 ## Overview
 OneOS is a distributed middleware for running edge computing applications, which follows the POSIX standards. The objective is to create software that deals with both heterogeneity and dynamism in order to help developers as well as management services.
 
-> Before moving further read this small intro about ThingsJS
+> Before moving further read this small intro about [ThingsJS](https://github.com/himanshujaidka/OneOS/wiki/ThingsJS-Intro)
 
 
 ### Features of OneOS
@@ -23,4 +23,7 @@ different runtimes.
 ### Let's understand with the video-surveillance example
 ![video-surveillance app img](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/9708727/9708918/9708969/9708969-fig-1-source-large.gif)
 
-1. The components of this app are written in javascript and initially using the  framework. 
+1. The 5 components of this app are written in javascript and initially using the ThingsJS framework. 
+2. While breaking down the application we can easily deploy the components across various devices.
+3. In this example each component is written in javascript using the things-js module.
+
