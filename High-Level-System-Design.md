@@ -5,3 +5,9 @@
 * _Arbitrary network topology_ : There is no dedicated physical network topology. We design OneOS to support any arbitrary network of devices.
 * _Energy Consumption_ : At this point, we are not considering the energy constraints for deploying OneOS on IoT devices.
 2. Our goal is to provide a single system image of a computer network by hiding the logistical complexities of distributed computing.
+3. Logical Network Topology_: Here we are using the flat topology, because it is Moore durable against any node failures.
+4. Middleware Model
+5. Service Model
+6. Operational Model
+7. Programming Model
+
