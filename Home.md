@@ -35,6 +35,6 @@ different runtimes.
 7. Now revisit the example by using POSIX standards instead of pubsub services used by the ThingsJS API.
 8. In single host version the logic for the communication of the application is written separately.
 9. This would help to differentiate between the communication and storage logistics from the application.
-10. You can better picture of this from here.
+10. You can better picture of this from [here](https://github.com/himanshujaidka/OneOS/wiki/Code-for-the-5-components-using-pubs-services.).
 
 
