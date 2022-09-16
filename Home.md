@@ -31,5 +31,10 @@ different runtimes.
 3. In this example each component is written in javascript using the things-js module.
 4. In this example applications are using PubSub for communications
 5. Through ThingsJS api we will provide the interface to the platform.
-6. 
+6. We observe that the APIs are related to the logistics of data.
+7. Now revisit the example by using POSIX standards instead of pubsub services used by the ThingsJS API.
+8. In single host version the logic for the communication of the application is written separately.
+9. This would help to differentiate between the communication and storage logistics from the application.
+10. You can better picture of this from here.
+
 
