@@ -29,4 +29,7 @@ different runtimes.
 1. The 5 components of this app are written in javascript and initially using the ThingsJS framework. 
 2. While breaking down the application we can easily deploy the components across various devices.
 3. In this example each component is written in javascript using the things-js module.
+4. In this example applications are using PubSub for communications
+5. Through ThingsJS api we will provide the interface to the platform.
+6. 
 
