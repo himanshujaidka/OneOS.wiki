@@ -37,4 +37,5 @@ different runtimes.
 9. This would help to differentiate between the communication and storage logistics from the application.
 10. You can better picture of this from [here](https://github.com/himanshujaidka/OneOS/wiki/Code-for-the-5-components-using-pubs-services.).
 11. In this way we can simply use the same components in any other applications by simple changing the communication protocols.
+12. This will also the make the application portable and flexible.
 
