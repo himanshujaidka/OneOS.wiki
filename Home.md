@@ -38,4 +38,6 @@ different runtimes.
 10. You can better picture of this from [here](https://github.com/himanshujaidka/OneOS/wiki/Code-for-the-5-components-using-pubs-services.).
 11. In this way we can simply use the same components in any other applications by simple changing the communication protocols.
 12. This will also the make the application portable and flexible.
+13. **Need for the I/O interface**: after adopting the standard I/O interface such as POSIX, it would be easier to adopt the new framework and there is no much cost in writing the new application. We can easily reuse the application logic.
+14. **Distributed Operating System**: We can easily distribute this example which was written using POSIX services to the another OS without any change in the API.
 
