@@ -27,17 +27,18 @@ different runtimes.
 ![video-surveillance app img](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/9708727/9708918/9708969/9708969-fig-1-source-large.gif)
 
 1. The 5 components of this app are written in javascript and initially using the ThingsJS framework. 
-2. While breaking down the application we can easily deploy the components across various devices.
+2. While breaking down the application we can quickly deploy the components across various devices.
 3. In this example each component is written in javascript using the things-js module.
 4. In this example applications are using PubSub for communications
-5. Through ThingsJS api we will provide the interface to the platform.
-6. We observe that the APIs are related to the logistics of data.
+5. Through ThingsJS API we will provide the interface to the platform.
+6. We observe that the APIs are related to data logistics.
 7. Now revisit the example by using POSIX standards instead of pubsub services used by the ThingsJS API.
-8. In single host version the logic for the communication of the application is written separately.
+8. In a single host version the logic for the communication of the application is written separately.
 9. This would help to differentiate between the communication and storage logistics from the application.
-10. You can better picture of this from [here](https://github.com/himanshujaidka/OneOS/wiki/Code-for-the-5-components-using-pubs-services.).
-11. In this way we can simply use the same components in any other applications by simple changing the communication protocols.
-12. This will also the make the application portable and flexible.
-13. **Need for the I/O interface**: after adopting the standard I/O interface such as POSIX, it would be easier to adopt the new framework and there is no much cost in writing the new application. We can easily reuse the application logic.
-14. **Distributed Operating System**: We can easily distribute this example which was written using POSIX services to the another OS without any change in the API.
+10. You can get a better picture of this from [here](https://github.com/himanshujaidka/OneOS/wiki/Code-for-the-5-components-using-pubs-services.).
+11. In this way we can simply use the same components in any other applications by simply changing the communication protocols.
+12. This will also make the application portable and flexible.
+13. **Need for the I/O interface**: after adopting the standard I/O interface such as POSIX, it would be easier to adopt the new framework and there is not much cost in writing the new application. We can easily reuse the application logic.
+14. **Distributed Operating System**: We can easily distribute this example which was written using POSIX services to another OS without any change in the API.
+
 
