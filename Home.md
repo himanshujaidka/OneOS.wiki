@@ -51,8 +51,13 @@ different runtimes.
 2. Our observation mainly answered all these questions i.e.
 
    2.1. Does OneOs reduce programming overhead?
+
+  Answer: Compare the lines of code between OneOS and ThingsJS. In OneOS the code is decreased by 24% of the average. The reduced code size suggests a 
+          decrease in the programming labor. After this, the code for OneOS is more portable.
    
    2.2. Does OneOS introduce additional latency between the user application and the underlying platform?
+   
+  Answer: We compare the benchmark performance after deploying a native Linux pipeline versus the OneOS virtual pipeline. As a result, OneOS middleware adds about 42% latency overhead for each message. The overhead consists of 3 components i.e. a.)serialization,b.) deserialization and c.) redirection.
 
    2.3. How does OneOS compare to a standard IoT platform in terms of performance?
   
