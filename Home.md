@@ -41,4 +41,10 @@ different runtimes.
 13. **Need for the I/O interface**: after adopting the standard I/O interface such as POSIX, it would be easier to adopt the new framework and there is not much cost in writing the new application. We can easily reuse the application logic.
 14. **Distributed Operating System**: We can easily distribute this example which was written using POSIX services to another OS without any change in the API.
 
+## Implementation
+1. We choose Javascript for writing the prototype of the OneOS.
+2. Runtime is also written in javascript, and currently, it supports JavaScipt, WebAssembly, and Python programs.
+3. It is a single-threaded execution and an event-driven model makes it insignificant to build Actor systems.
 
+## Experimental Setup and Results
+1.
