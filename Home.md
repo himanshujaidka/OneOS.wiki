@@ -59,9 +59,10 @@ different runtimes.
    2.4. Is OneOS able to provide failure transparency?
 
                                         Benchmark applications
+
 ***
 
 ![9708969-table-1-source-large](https://user-images.githubusercontent.com/58654018/191337795-8468f3cd-9025-405c-96bd-7f4b82fbce6e.gif)
 
 
-3. 
+3. So from the above example you can easily get a better picture of the difference between the execution of ThingsJS and OneOS.
