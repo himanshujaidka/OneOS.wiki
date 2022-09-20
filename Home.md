@@ -47,4 +47,14 @@ different runtimes.
 3. It is a single-threaded execution and an event-driven model makes it insignificant to build Actor systems.
 
 ## Experimental Setup and Results
-1.
+1. We run some benchmark applications on ThingsJS and OneOS and then compare the execution time and average throughput of the communication between the processes.
+2. Our observation mainly answered all these questions i.e.
+
+   2.1. Does OneOs reduce programming overhead?
+   
+   2.2. Does OneOS introduce additional latency between the user application and the underlying platform?
+
+   2.3. How does OneOS compare to a standard IoT platform in terms of performance?
+  
+   2.4. Is OneOS able to provide failure transparency?
+3. 
