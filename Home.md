@@ -61,10 +61,12 @@ different runtimes.
 
    2.3. How does OneOS compare to a standard IoT platform in terms of performance?
 
-   Answer: After running benchmarks on OneOS and ThingsJS and ThingsJS+emq, we compare the performance with each other and as a result it is clear that OneOS executes about 3.2x faster than average. 
+   Answer: After running benchmarks on OneOS and ThingsJS and ThingsJS+emq, we compare the performance with each other and as a result it is clear that OneOS executes about 3.2x faster than average. [click here for image](https://github.com/himanshujaidka/OneOS/wiki/_new)
 
   
    2.4. Is OneOS able to provide failure transparency?
+
+  Answer: Once the failure is detected in the system, the OneOS scheduler selects the live node and restarts the process on it. The estimated time between the node failure detection and to recover is 1 second. And the failure detection latency depends on the heartbeat rate of the consensus protocol.For future work we need to add further support for the failure tolerance.
 
                                         Benchmark applications
 
