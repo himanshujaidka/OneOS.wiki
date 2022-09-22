@@ -60,6 +60,9 @@ different runtimes.
   Answer: We compare the benchmark performance after deploying a native Linux pipeline versus the OneOS virtual pipeline. As a result, OneOS middleware adds about 42% latency overhead for each message. The overhead consists of 3 components i.e. a.)serialization,b.) deserialization and c.) redirection.
 
    2.3. How does OneOS compare to a standard IoT platform in terms of performance?
+
+   Answer: After running benchmarks on OneOS and ThingsJS and ThingsJS+emq, we compare the performance with each other and as a result it is clear that OneOS executes about 3.2x faster than average. 
+
   
    2.4. Is OneOS able to provide failure transparency?
 
