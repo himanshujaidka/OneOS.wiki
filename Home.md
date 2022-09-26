@@ -76,3 +76,11 @@ different runtimes.
 
 
 3. So from the above example you can easily get a better picture of the difference between the execution of ThingsJS and OneOS.
+
+## Future work
+
+1. Need to design OneOS scheduler for the constraints entered by the user through DSL, which would select the appropriate runtimes to deploy the pipeline.
+2. As of now we are not taking care of the energy consumption so in future we are looking for more optimized way to save the energy.
+3. We want to run more legacy applications without source code so there is need to widen the support of OneOS.
+4. We also want to support more complex many-to-many data flow in our DSL.
+5. We also want to extend the failure tolerance capabilities, by adding support for preemptive migration to prevent the loss of process state.
